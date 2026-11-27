@@ -1,0 +1,18 @@
+BRAGAMARCENARIA | GESTÃO — PROJETO ANDROID
+
+Este pacote contém a versão HTML atualmente localizada, incorporada como recurso offline em um aplicativo Android WebView.
+A identidade visual/logomarca que já está embutida no HTML foi preservada.
+
+IMPORTANTE SOBRE DADOS:
+- O aplicativo atual salva os registros no armazenamento local do navegador (localStorage).
+- Esta versão Android usa armazenamento local próprio do WebView. Os dados do Chrome NÃO são copiados automaticamente.
+- Antes de migrar, exporte o backup no aplicativo aberto no Chrome. Depois da instalação do APK, use Importar backup no módulo Configurações.
+- A integração Supabase/autenticação multiusuário ainda não está implementada neste código.
+
+COMO GERAR O APK:
+1. Abra esta pasta no Android Studio.
+2. Aguarde a sincronização do Gradle e instale os componentes Android SDK solicitados.
+3. Use Build > Build Bundle(s) / APK(s) > Build APK(s).
+4. O APK de teste será criado em app/build/outputs/apk/debug/app-debug.apk.
+
+Este pacote é o projeto-fonte Android, NÃO é ainda um APK compilado/assinado.
