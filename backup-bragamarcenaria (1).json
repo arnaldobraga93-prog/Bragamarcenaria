@@ -1,0 +1,140 @@
+{
+  "clientes": [
+    {
+      "id": "275feb1a-b193-4aa1-9e1d-60399c166e68",
+      "nome": "Arnaldo Braga ",
+      "telefone": null,
+      "email": null,
+      "documento": null,
+      "endereco": null,
+      "observacoes": null,
+      "criadoEm": "2026-11-23T18:46:22.913Z"
+    },
+    {
+      "id": "9e743295-f78d-4b34-9f6f-8aa551a1376d",
+      "nome": "Ana Maria ",
+      "telefone": "61992671598",
+      "email": "chiquinhaaraujo125@gmail.com",
+      "documento": "00000000000000",
+      "endereco": "Quadra 16, Lote 6A — Mansões Pôr do Sol",
+      "observacoes": null,
+      "criadoEm": "2026-11-23T18:48:11.189Z"
+    }
+  ],
+  "projetos": [
+    {
+      "id": "d449454f-a7e0-41c7-b317-93e966aade72",
+      "nome": "Cozinha residencial ",
+      "clienteId": "275feb1a-b193-4aa1-9e1d-60399c166e68",
+      "ambiente": "Cozinha ",
+      "status": "Visita técnica",
+      "prazo": "2026-11-19",
+      "valor": 200000,
+      "descricao": null,
+      "criadoEm": "2026-11-23T18:50:54.379Z"
+    },
+    {
+      "id": "62d30024-7e78-49cd-886d-2ade56a5ecf3",
+      "nome": "Braga Marcenaria",
+      "clienteId": "275feb1a-b193-4aa1-9e1d-60399c166e68",
+      "ambiente": "Sala",
+      "status": "Lead",
+      "prazo": "2026-11-11",
+      "valor": 30000,
+      "descricao": null,
+      "criadoEm": "2026-11-23T18:57:42.968Z"
+    },
+    {
+      "id": "5f9089dc-a232-4025-9223-b2bf7a31cfd0",
+      "nome": "Cozinha ",
+      "clienteId": "9e743295-f78d-4b34-9f6f-8aa551a1376d",
+      "ambiente": "Cozinha ",
+      "status": "Lead",
+      "prazo": "2026-11-18",
+      "valor": 50000,
+      "descricao": null,
+      "criadoEm": "2026-11-23T18:59:21.008Z"
+    }
+  ],
+  "medicoes": [
+    {
+      "id": "81dfc609-0e84-4b9a-8533-a021b37bf1c7",
+      "projetoId": "d449454f-a7e0-41c7-b317-93e966aade72",
+      "ambiente": "Cozinha residencial ",
+      "largura": 2500,
+      "altura": 2200,
+      "profundidade": 600,
+      "data": "2026-11-27",
+      "responsavel": "Arnaldo ",
+      "observacoes": "Bbbhfdgvc",
+      "criadoEm": "2026-11-23T19:02:16.575Z"
+    }
+  ],
+  "orcamentos": [
+    {
+      "id": "6fb404fc-ffd3-4b12-84ef-bfd5181ce3bc",
+      "projetoId": "d449454f-a7e0-41c7-b317-93e966aade72",
+      "descricao": null,
+      "materiais": 2500,
+      "ferragens": 250,
+      "maoObra": 1500,
+      "instalacao": 250,
+      "frete": 150,
+      "terceiros": 100,
+      "despesas": 150,
+      "impostos": 15,
+      "margem": 30,
+      "validade": "2026-11-23",
+      "status": "Rascunho",
+      "custoTotal": 4900,
+      "valorFinal": 8909.090909090908,
+      "criadoEm": "2026-11-23T19:06:12.078Z"
+    }
+  ],
+  "pedidos": [],
+  "materiais": [],
+  "fornecedores": [],
+  "compras": [],
+  "producao": [],
+  "instalacoes": [],
+  "financeiro": [],
+  "posvenda": [],
+  "usuarios": [],
+  "logs": [
+    {
+      "id": "771785b5-0192-4f5c-b203-dff156153b11",
+      "msg": "Orçamentos: novo registro",
+      "at": "2026-11-23T19:06:12.078Z"
+    },
+    {
+      "id": "e123695b-0af6-4c88-bc69-8258a24fdd54",
+      "msg": "Medições: novo registro",
+      "at": "2026-11-23T19:02:16.575Z"
+    },
+    {
+      "id": "c0514320-e467-402d-9bee-d821b5bb2050",
+      "msg": "Projetos: novo registro",
+      "at": "2026-11-23T18:59:21.008Z"
+    },
+    {
+      "id": "9fc330ae-521f-46b3-827f-368aee814d08",
+      "msg": "Projetos: novo registro",
+      "at": "2026-11-23T18:57:42.969Z"
+    },
+    {
+      "id": "66ac5a2b-25e6-4b8f-9d4f-af8de8f2a508",
+      "msg": "Projetos: novo registro",
+      "at": "2026-11-23T18:50:54.379Z"
+    },
+    {
+      "id": "315073d5-b67f-4ee0-bf79-112e903719d2",
+      "msg": "Clientes: novo registro",
+      "at": "2026-11-23T18:48:11.189Z"
+    },
+    {
+      "id": "ca4ac865-d88f-469e-9177-8bc2b122dcaa",
+      "msg": "Clientes: novo registro",
+      "at": "2026-11-23T18:46:22.920Z"
+    }
+  ]
+}
